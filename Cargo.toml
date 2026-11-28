@@ -55,8 +55,12 @@ path = "src/bin/x402_server.rs"
 # Core library
 synapsis-core = { git = "https://github.com/MethodWhite/synapsis-core", rev = "d97f56767a9bba5eb2df23777bfaad8cbd2717dc", version = "0.9" }
 
-# Klidara wallet integration (--features klidara for x402 payments)
-klidara = { git = "https://github.com/MethodWhite/klidara", rev = "320573cc5b18db07d5ca67a18c93ecc941e3d063", optional = true }
+# Klidara wallet integration (--features klidara for x402 payments).
+# Pinned to a commit on klidara's main: 8e75089, 2026-11-28. That revision
+# contains the Argon2id KDF and the empty-passphrase rejection
+# (MethodWhite/klidara#20), plus the accounts, audit and export modules.
+# Keep this a full SHA and bump it deliberately; never point at a branch.
+klidara = { git = "https://github.com/MethodWhite/klidara", rev = "8e75089aad5ed4b35eed6cbdc49ca876614708f1", optional = true }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 rusqlite = { version = "0.31", features = ["bundled", "blob", "serde_json"] }
