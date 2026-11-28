@@ -224,39 +224,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "arca"
-version = "0.1.0"
-source = "git+https://github.com/MethodWhite/Arca?rev=d1bf1137494201c6485ef7c7e35f7672de382603#d1bf1137494201c6485ef7c7e35f7672de382603"
-dependencies = [
- "aes-gcm 0.10.3",
- "anyhow",
- "argon2",
- "axum",
- "base64",
- "bip32",
- "bip39",
- "chrono",
- "clap",
- "dirs 6.0.0",
- "ed25519-dalek",
- "hex",
- "hmac",
- "k256",
- "printpdf",
- "qrcode",
- "rand 0.8.7",
- "reqwest",
- "serde",
- "serde_json",
- "sha2 0.11.0",
- "sha3 0.10.9",
- "thiserror 2.0.20",
- "tokio",
- "tower-http",
- "zeroize",
-]
-
-[[package]]
 name = "argon2"
 version = "0.5.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2168,6 +2135,39 @@ dependencies = [
 ]
 
 [[package]]
+name = "klidara"
+version = "0.1.0"
+source = "git+https://github.com/MethodWhite/klidara?rev=8e75089aad5ed4b35eed6cbdc49ca876614708f1#8e75089aad5ed4b35eed6cbdc49ca876614708f1"
+dependencies = [
+ "aes-gcm 0.10.3",
+ "anyhow",
+ "argon2",
+ "axum",
+ "base64",
+ "bip32",
+ "bip39",
+ "chrono",
+ "clap",
+ "dirs 6.0.0",
+ "ed25519-dalek",
+ "hex",
+ "hmac",
+ "k256",
+ "printpdf",
+ "qrcode",
+ "rand 0.8.7",
+ "reqwest",
+ "serde",
+ "serde_json",
+ "sha2 0.11.0",
+ "sha3 0.10.9",
+ "thiserror 2.0.20",
+ "tokio",
+ "tower-http",
+ "zeroize",
+]
+
+[[package]]
 name = "lazy_static"
 version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3996,7 +3996,6 @@ version = "0.13.1"
 dependencies = [
  "aes-gcm 0.11.0",
  "anyhow",
- "arca",
  "audit-chain",
  "base64",
  "chrono",
@@ -4007,6 +4006,7 @@ dependencies = [
  "hex",
  "hmac",
  "hostname",
+ "klidara",
  "mdns-sd",
  "proptest",
  "quinn",

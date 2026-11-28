@@ -9,7 +9,7 @@ runs:
       run: |
         mkdir -p deps
         sed -i.bak 's|\.\./synapsis-core|deps/synapsis-core|g' Cargo.toml
-        sed -i.bak '/^\[patch.*Arca\]/,/^$/d' Cargo.toml
+        sed -i.bak '/^\[patch.*klidara\]/,/^$/d' Cargo.toml
     - uses: actions/checkout@v4
       with:
         repository: MethodWhite/synapsis-core

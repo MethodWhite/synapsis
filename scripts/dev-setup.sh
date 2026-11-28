@@ -16,7 +16,7 @@ SIBLING_REPOS=(
   "rag-agentic"
   "prusia-vault"
   "ztf"
-  "arca"
+  "klidara"
 )
 
 echo "🔧 dev-setup.sh — $PROJECT_NAME"

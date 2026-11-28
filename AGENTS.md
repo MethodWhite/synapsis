@@ -218,7 +218,7 @@ develop ──► PR a main ──► tag vX.Y.Z ──► GitHub Release
 |------|------------|----------------|--------|
 | `MethodWhite/synapsis` | Motor de memoria MCP | `develop` | Activo |
 | `MethodWhite/synapsis-core` | Librería core (dominio, storage, PQC) | `main` | Activo |
-| `MethodWhite/Arca` | Wallet autogestionado (privado) | `main` | Activo |
+| `MethodWhite/klidara` | Wallet autogestionado (privado, ex `Arca`) | `main` | Activo |
 | `MethodWhite/synapsis-landing` | Landing page | `main` | Activo |
 
 ### Dependencias entre repos
@@ -226,9 +226,10 @@ develop ──► PR a main ──► tag vX.Y.Z ──► GitHub Release
 ```
 synapsis ──► synapsis-core (público, git dependency)
     │
-    └──► Arca (privado, optional feature --features arca)
+    └──► klidara (privado, optional feature --features klidara)
 ```
 
 - CI en `synapsis` clona `synapsis-core` como sibling con `[patch]`
-- `Arca` no se clona en CI (privado, feature optional)
-- Para builds locales con Arca: `cargo build --features arca`
+- `klidara` no se clona en CI (privado, feature optional)
+- Para builds locales con klidara: `cargo build --features klidara`
+  (`--features arca` sigue funcionando como alias obsoleto, a retirar en la próxima release)
